@@ -1,0 +1,227 @@
+[
+  {
+    "invitationId": "invitation-001",
+    "userId": "user-123",
+    "couple": {
+      "firstCouple": {
+        "name": "John Doe",
+        "subtitle": "Son of Mr. & Mrs. Doe",
+        "instagram": "john_doe",
+        "facebook": "john.doe",
+        "twitter": "john_doe",
+        "youtube": "johndoechannel"
+      },
+      "secondCouple": {
+        "name": "Jane Smith",
+        "subtitle": "Daughter of Mr. & Mrs. Smith",
+        "instagram": "jane_smith",
+        "facebook": "jane.smith",
+        "twitter": "jane_smith",
+        "youtube": "janesmithchannel"
+      }
+    },
+    "theme": "classic",
+    "eventSchedule": [
+      {
+        "eventName": "Wedding Ceremony",
+        "location": "Grand Ballroom Hotel Indonesia",
+        "address": "Jl. MH Thamrin No. 1, Jakarta",
+        "eventDate": "2026-01-20",
+        "startTime": "10:00",
+        "endTime": "12:00",
+        "timeZone": "GMT+7",
+        "navigatonMapUrl": "https://maps.google.com/example1"
+      }
+    ],
+    "gallery": "/images/wedding1-gallery",
+    "music": "/music/wedding1.mp3",
+    "loveStory": "They met in university and grew closer during group projects.",
+    "wishes": [
+      {
+        "senderName": "Alice",
+        "message": "Congratulations on your big day!"
+      }
+    ],
+    "gift": "Bank Transfer BCA 123456789",
+    "rsvp": "Yes",
+    "streamingUrl": "https://youtube.com/streamwedding1",
+    "instagramStory": "https://instagram.com/stories/johnandjane",
+    "quote": "Two souls with but a single thought; two hearts that beat as one.",
+    "setting": {
+      "invitationTitle": "Wedding of John & Jane",
+      "labelInvitation": "You're Invited!",
+      "language": "en",
+      "invitationUrl": "/john-jane",
+      "font": {
+        "fontHeading": "Playfair Display",
+        "fontContent": "Roboto",
+        "heading1Size": "32px",
+        "heading2Size": "24px",
+        "contentSize": "16px",
+        "caption": "14px"
+      },
+      "invitationContent": {
+        "openingText": "Dear friends and family, we are delighted to invite you...",
+        "eventText": "Join us for the wedding ceremony at 10 AM followed by reception...",
+        "closingText": "We look forward to celebrating with you!",
+        "giftSectionText": "If you wish to give a gift, you can choose from our wishlist or send directly.",
+        "giftAddressText": "Send gifts to: Jl. Contoh No. 123, Jakarta",
+        "giftListText": "Our gift list includes items we would love to receive..."
+      },
+      "coverPicture1": "/images/john-jane-cover1.jpg",
+      "coverPicture2": "/images/john-jane-cover2.jpg",
+      "whatsAppFormat": "Hi, I’m attending John & Jane’s wedding!",
+      "etc": ""
+    }
+  },
+  {
+    "invitationId": "invitation-002",
+    "userId": "user-123",
+    "couple": {
+      "firstCouple": {
+        "name": "Michael Jordan",
+        "subtitle": "Son of Mr. & Mrs. Jordan",
+        "instagram": "michael_jordan",
+        "facebook": "michael.jordan",
+        "twitter": "michaeljordan",
+        "youtube": "mjordanchannel"
+      },
+      "secondCouple": {
+        "name": "Emily Rose",
+        "subtitle": "Daughter of Mr. & Mrs. Rose",
+        "instagram": "emily_rose",
+        "facebook": "emily.rose",
+        "twitter": "emilyrose",
+        "youtube": "emilyrosechannel"
+      }
+    },
+    "theme": "modern",
+    "eventSchedule": [
+      {
+        "eventName": "Wedding Reception",
+        "location": "Beach Resort Bali",
+        "address": "Jl. Pantai Kuta, Bali",
+        "eventDate": "2026-02-14",
+        "startTime": "16:00",
+        "endTime": "22:00",
+        "timeZone": "GMT+8",
+        "navigatonMapUrl": "https://maps.google.com/example2"
+      }
+    ],
+    "gallery": "/images/wedding2-gallery",
+    "music": "/music/wedding2.mp3",
+    "loveStory": "They met during a holiday in Bali and decided to return for their wedding.",
+    "wishes": [
+      {
+        "senderName": "David",
+        "message": "Wishing you a lifetime of happiness together!"
+      }
+    ],
+    "gift": "BNI Account 987654321",
+    "rsvp": "No",
+    "streamingUrl": "https://youtube.com/streamwedding2",
+    "instagramStory": "https://instagram.com/stories/michaelandemily",
+    "quote": "A successful marriage requires falling in love many times, always with the same person.",
+    "setting": {
+      "invitationTitle": "Wedding of Michael & Emily",
+      "labelInvitation": "Join Us!",
+      "language": "en",
+      "invitationUrl": "/michael-emily",
+      "font": {
+        "fontHeading": "Lora",
+        "fontContent": "Open Sans",
+        "heading1Size": "30px",
+        "heading2Size": "22px",
+        "contentSize": "15px",
+        "caption": "13px"
+      },
+      "invitationContent": {
+        "openingText": "We’re so happy to share this day with you...",
+        "eventText": "Celebrate love at the beach with us...",
+        "closingText": "Let’s dance the night away!",
+        "giftSectionText": "Gifts are welcome but not necessary.",
+        "giftAddressText": "Please send to: Beach Villa Bali",
+        "giftListText": "Honeymoon fund appreciated."
+      },
+      "coverPicture1": "/images/michael-emily-cover1.jpg",
+      "coverPicture2": "/images/michael-emily-cover2.jpg",
+      "whatsAppFormat": "I will attend Michael & Emily’s wedding!",
+      "etc": ""
+    }
+  },
+  {
+    "invitationId": "invitation-003",
+    "userId": "user-456",
+    "couple": {
+      "firstCouple": {
+        "name": "David Beckham",
+        "subtitle": "Son of Mr. & Mrs. Beckham",
+        "instagram": "david_beckham",
+        "facebook": "david.beckham",
+        "twitter": "davidbeckham",
+        "youtube": "dbeckhamchannel"
+      },
+      "secondCouple": {
+        "name": "Victoria Adams",
+        "subtitle": "Daughter of Mr. & Mrs. Adams",
+        "instagram": "victoria_adams",
+        "facebook": "victoria.adams",
+        "twitter": "victoriaadams",
+        "youtube": "vadamschannel"
+      }
+    },
+    "theme": "luxury",
+    "eventSchedule": [
+      {
+        "eventName": "Wedding Banquet",
+        "location": "London Palace Hotel",
+        "address": "1 Royal Street, London",
+        "eventDate": "2026-03-10",
+        "startTime": "18:00",
+        "endTime": "23:00",
+        "timeZone": "GMT+0",
+        "navigatonMapUrl": "https://maps.google.com/example3"
+      }
+    ],
+    "gallery": "/images/wedding3-gallery",
+    "music": "/music/wedding3.mp3",
+    "loveStory": "From teammates to soulmates, their love story is one for the ages.",
+    "wishes": [
+      {
+        "senderName": "Sophia",
+        "message": "May your journey together be filled with love and joy."
+      }
+    ],
+    "gift": "HSBC Account 11223344",
+    "rsvp": "Yes",
+    "streamingUrl": "https://youtube.com/streamwedding3",
+    "instagramStory": "https://instagram.com/stories/davidandvictoria",
+    "quote": "Where there is love, there is life.",
+    "setting": {
+      "invitationTitle": "Wedding of David & Victoria",
+      "labelInvitation": "Royal Invitation",
+      "language": "en",
+      "invitationUrl": "/david-victoria",
+      "font": {
+        "fontHeading": "Georgia",
+        "fontContent": "Arial",
+        "heading1Size": "34px",
+        "heading2Size": "26px",
+        "contentSize": "16px",
+        "caption": "12px"
+      },
+      "invitationContent": {
+        "openingText": "We’re honored to invite you...",
+        "eventText": "Join us for a royal celebration...",
+        "closingText": "Let love reign forever.",
+        "giftSectionText": "Your blessings are the greatest gift.",
+        "giftAddressText": "London Palace Hotel",
+        "giftListText": "Charity donations preferred."
+      },
+      "coverPicture1": "/images/david-victoria-cover1.jpg",
+      "coverPicture2": "/images/david-victoria-cover2.jpg",
+      "whatsAppFormat": "I’m attending David & Victoria’s royal wedding!",
+      "etc": ""
+    }
+  }
+]

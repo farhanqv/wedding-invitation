@@ -1,0 +1,66 @@
+version: '3.3'
+
+services:
+  database:
+    image: postgres:15-alpine
+    container_name: wedding_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: wedding_invitations
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - wedding_network
+
+  backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    container_name: wedding_backend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DB_HOST: database
+      DB_PORT: 5432
+      DB_NAME: wedding_invitations
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      ACCESS_TOKEN_SECRET: change_this_secret_in_production_use_random_64_char_string
+      REFRESH_TOKEN_SECRET: change_this_secret_too_in_production_use_another_random_string
+    depends_on:
+      - database
+    networks:
+      - wedding_network
+
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: http://localhost:3000
+    container_name: wedding_frontend
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    networks:
+      - wedding_network
+
+volumes:
+  postgres_data:
+
+networks:
+  wedding_network:

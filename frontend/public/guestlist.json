@@ -1,0 +1,14 @@
+[
+    {
+        "guestListId": "",
+        "weddingId": "",
+        "guests": [
+            {
+                "name": "",
+                "group": "",
+                "invitationStatus": "",
+                "rsvpStatus": ""
+            }
+        ]
+    }
+]
